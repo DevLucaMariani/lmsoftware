@@ -175,8 +175,6 @@ p, ul { margin: 0.75rem 0 0; }
 .documento li + li { margin-top: 0.5rem; }
 .documento ul { padding-left: 1.25rem; }
 
-/* Segnaposto da riempire prima di pubblicare: deve saltare all'occhio. */
-
 /* Piede */
 
 .piede {
