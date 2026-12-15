@@ -1,0 +1,2 @@
+# Terminazioni di riga decise qui, non lasciate a core.autocrlf.
+* text=auto eol=lf

@@ -1,0 +1,199 @@
+/* Foglio unico per tutte le pagine. Solo font di sistema, nessuna risorsa esterna. */
+
+:root {
+  color-scheme: light dark;
+  --sfondo: #f8fafa;
+  --testo: #17242a;
+  --testo-lieve: #4c5d65;
+  --linea: #cbd5d8;
+  --accento: #0b5563;
+  --avviso-sfondo: #ffe9a8;
+  --avviso-testo: #3d2c00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sfondo: #11191d;
+    --testo: #e6edef;
+    --testo-lieve: #a5b5bb;
+    --linea: #33434a;
+    --accento: #7fcbdb;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--testo);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.riga {
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+a {
+  color: var(--accento);
+  text-underline-offset: 0.2em;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--accento);
+  outline-offset: 3px;
+}
+
+/* Destinazione del salto al contenuto: riceve il focus, ma non e' un comando. */
+main:focus { outline: none; }
+
+.salta {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 1;
+  padding: 0.6rem 1rem;
+  background: var(--accento);
+  color: var(--sfondo);
+}
+
+.salta:focus { top: 1rem; }
+
+/* Testata */
+
+.testata { border-bottom: 1px solid var(--linea); }
+
+.testata .riga {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 2rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.marchio {
+  padding: 0.5rem 0;
+  color: var(--testo);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.testata ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.testata li a {
+  display: block;
+  padding: 0.6rem 0;
+}
+
+/* Testi */
+
+h1, h2, h3 {
+  margin: 0;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  max-width: 24ch;
+  font-size: clamp(2rem, 1.3rem + 3.2vw, 3.4rem);
+  letter-spacing: -0.02em;
+}
+
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.15rem; }
+
+p, ul { margin: 0.75rem 0 0; }
+
+.apertura { padding-top: clamp(3rem, 9vw, 6.5rem); padding-bottom: clamp(3rem, 8vw, 5.5rem); }
+
+.apertura p {
+  max-width: 38rem;
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+}
+
+/* Sezioni della home: titolo a sinistra, contenuto a destra; una colonna sul telefono. */
+
+.sezione {
+  display: grid;
+  gap: 1.5rem;
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.sezione::before {
+  content: "";
+  grid-column: 1 / -1;
+  border-top: 2px solid var(--testo);
+}
+
+.sezione > * { min-width: 0; }
+
+.voci > div + div {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--linea);
+}
+
+.voci p { max-width: 38rem; margin-top: 0.4rem; }
+
+.dati { margin: 0; }
+.dati dt { color: var(--testo-lieve); font-size: 0.95rem; }
+.dati dd { margin: 0 0 1.1rem; }
+.dati dd:last-child { margin-bottom: 0; }
+
+@media (min-width: 48rem) {
+  .sezione { grid-template-columns: 15rem 1fr; gap: 2rem; }
+}
+
+/* Pagine di solo testo */
+
+.documento { padding-top: 3rem; padding-bottom: 4rem; }
+.documento > * { max-width: 42rem; }
+.documento h2 { margin-top: 2.5rem; }
+.documento li + li { margin-top: 0.5rem; }
+.documento ul { padding-left: 1.25rem; }
+
+/* Segnaposto da riempire prima di pubblicare: deve saltare all'occhio. */
+
+/* Piede */
+
+.piede {
+  border-top: 1px solid var(--linea);
+  color: var(--testo-lieve);
+  font-size: 0.95rem;
+}
+
+.piede .riga {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 2rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.piede p { margin: 0; padding: 0.5rem 0; }
+.piede a { display: inline-block; padding: 0.5rem 0; }

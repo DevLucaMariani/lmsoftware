@@ -1,0 +1,13 @@
+# Sito di LMSoftware di Luca Mariani
+
+Presentazione della ditta: https://lmsoftware.movewithcoach.it/
+
+HTML e CSS statici, nessuna dipendenza, nessun JavaScript, nessuna risorsa
+esterna. Pubblicato con GitHub Pages dal ramo principale.
+
+## Regole
+
+- Niente cookie, analitiche, moduli o risorse esterne senza aggiornare prima
+  `privacy.html`, che descrive solo cio' che il sito fa davvero.
+- Testata e piede sono ripetuti nelle tre pagine: si cambiano insieme.
+- Testo visibile con le accentate (UTF-8); README in ASCII.
