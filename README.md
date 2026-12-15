@@ -1,4 +1,4 @@
-# Sito di LMSoftware di Luca Mariani
+# Sito di LMSoftware di Mariani Luca
 
 Presentazione della ditta: https://lmsoftware.movewithcoach.it/
 
