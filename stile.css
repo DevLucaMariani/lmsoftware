@@ -292,3 +292,23 @@ padding-block:3rem}
 .documento{padding-block:2.5rem}
 .piede .riga{align-items:flex-start}
 }
+
+/* Pose della mascotte in abito: la scrivania in apertura e' piu' larga delle figure in piedi. */
+.ritratto img{width:min(100%,360px)}
+.mascotte-servizio{width:auto;
+height:88px;
+margin-bottom:1rem}
+@media(max-width:47rem){.ritratto{width:min(100%,300px)}
+.ritratto img{width:250px}
+.mascotte-servizio{height:72px}
+}
+/* Sul fondo scuro l'abito blu si perderebbe: un alone chiaro e sottile stacca la figura. */
+@media(prefers-color-scheme:dark){.mascotte{filter:drop-shadow(0 0 1.5px #e8f0ebcc) drop-shadow(0 0 14px #91d6df40)}
+}
+/* La testa sta a destra nella posa alla scrivania: il fumetto va a sinistra, sopra il portatile. */
+.ritratto .fumetto{left:2%;
+right:auto;
+top:4%;
+z-index:1;
+border-radius:1rem 1rem 0 1rem;
+transform:rotate(-4deg)}
