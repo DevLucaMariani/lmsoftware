@@ -12,7 +12,9 @@ esterna. Pubblicato con GitHub Pages dal ramo principale.
 - Testata e piede sono ripetuti nelle tre pagine: si cambiano insieme.
 - Testo visibile con le accentate (UTF-8); README in ASCII.
 - Immagini in `img/`, webp ridotte (pagina iniziale sotto 600 KB): la
-  mascotte viene da `../MyTeam/output/imagegen/mascotte-luca-2026-11-17/`
-  (la posa `saluta` generata da Codex il 19/12/2026 con lo stesso
-  riferimento), icone e schermate dai materiali delle app (MyTeam,
-  MyWeddingDay/app/scheda-play, MyRifiuti/store). Solo dati di esempio.
+  mascotte in abito da ufficio e' stata generata da Codex il 19/12/2026
+  partendo dalle pose in tuta di
+  `../MyTeam/output/imagegen/mascotte-luca-2026-11-17/` (le pose in tuta
+  restano li', non nel sito); icone e schermate dai materiali delle app
+  (MyTeam, MyWeddingDay/app/scheda-play, MyRifiuti/store). Solo dati di
+  esempio.
