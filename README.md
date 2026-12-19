@@ -11,3 +11,8 @@ esterna. Pubblicato con GitHub Pages dal ramo principale.
   `privacy.html`, che descrive solo cio' che il sito fa davvero.
 - Testata e piede sono ripetuti nelle tre pagine: si cambiano insieme.
 - Testo visibile con le accentate (UTF-8); README in ASCII.
+- Immagini in `img/`, webp ridotte (pagina iniziale sotto 600 KB): la
+  mascotte viene da `../MyTeam/output/imagegen/mascotte-luca-2026-11-17/`
+  (la posa `saluta` generata da Codex il 19/12/2026 con lo stesso
+  riferimento), icone e schermate dai materiali delle app (MyTeam,
+  MyWeddingDay/app/scheda-play, MyRifiuti/store). Solo dati di esempio.
