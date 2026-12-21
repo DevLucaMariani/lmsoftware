@@ -23,9 +23,7 @@ deposito pubblico DevLucaMariani/lmsoftware, ramo main.
   nessuna risorsa caricata da fuori e niente script/moduli/iframe/cookie
   (cio' che promette privacy.html), CNAME, sitemap. Verde; provata anche
   con errori finti (li trova tutti).
-- CLAUDE.md del progetto: NON creato. Il via e' arrivato da un'altra
-  chat, e le istruzioni di progetto le decide Luca: bozza pronta da
-  proporgli (regole qui sopra).
+- CLAUDE.md del progetto creato su via di Luca.
 
 ## Da guardare
 
