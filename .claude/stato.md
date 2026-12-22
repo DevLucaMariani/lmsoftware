@@ -35,12 +35,14 @@ deposito pubblico DevLucaMariani/lmsoftware, ramo main.
 - Correzione: `_config.yml` con `exclude` di README.md, CLAUDE.md e
   `.claude`; la verifica da' KO per ogni .md non escluso e per un
   `.nojekyll` (provata nei due sensi).
+- Push approvato da MyControlCenter e fatto (d09ff58..15548ac), Pages
+  costruito. Controllo in produzione: README.md, CLAUDE.md, _config.yml
+  e .claude/ 404; pagina iniziale, privacy, rifiuti/, rifiuti/privacy e
+  immagini 200.
 
 ## Da guardare
 
 - `rifiuti/index.html` scarica ancora `dati/calendario-2026.json`, anche
   se c'e' gia' quello del 2027: da decidere se e quando passare al 2027
   (pagina di RifiutiVerdellino).
-- Push in attesa di approvazione. Dopo il push: README.md e CLAUDE.md
-  devono dare 404; pagina iniziale, privacy e rifiuti/ 200. Il deposito
-  resta pubblico: niente segreti in nessun file.
+- Il deposito resta pubblico: niente segreti in nessun file.
