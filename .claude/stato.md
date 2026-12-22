@@ -25,14 +25,22 @@ deposito pubblico DevLucaMariani/lmsoftware, ramo main.
   con errori finti (li trova tutti).
 - CLAUDE.md del progetto creato su via di Luca.
 
+## 22/12/2026
+
+- Push di dbd192c e bafa6e9 non approvato da MyControlCenter: i file .md
+  in radice sono serviti dal sito (README.md rispondeva 200, CLAUDE.md
+  sarebbe andato online). Avevo scritto "per chi visita non cambia
+  nulla": era sbagliato, Jekyll salta solo le cartelle col punto, non i
+  .md senza intestazione.
+- Correzione: `_config.yml` con `exclude` di README.md, CLAUDE.md e
+  `.claude`; la verifica da' KO per ogni .md non escluso e per un
+  `.nojekyll` (provata nei due sensi).
+
 ## Da guardare
 
 - `rifiuti/index.html` scarica ancora `dati/calendario-2026.json`, anche
   se c'e' gia' quello del 2027: da decidere se e quando passare al 2027
   (pagina di RifiutiVerdellino).
-- Push non fatto: il commit della verifica e del diario aspetta
-  l'approvazione di MyControlCenter, se serve pubblicarlo (non cambia
-  nulla per chi visita: Pages costruisce con Jekyll, che salta le
-  cartelle col punto come `.claude/`; restano leggibili nel deposito
-  pubblico, quindi qui niente segreti). Se un giorno si aggiunge
-  `.nojekyll`, `.claude/` diventerebbe servita: da ricordare.
+- Push in attesa di approvazione. Dopo il push: README.md e CLAUDE.md
+  devono dare 404; pagina iniziale, privacy e rifiuti/ 200. Il deposito
+  resta pubblico: niente segreti in nessun file.

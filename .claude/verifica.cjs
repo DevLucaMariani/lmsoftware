@@ -133,6 +133,24 @@ if (fs.existsSync(sitemap)) {
   }
 }
 
+// 6. File che Pages non deve servire: ogni .md (README, CLAUDE...) va
+// escluso in _config.yml; .nojekyll farebbe servire anche .claude/.
+if (fs.existsSync(path.join(RADICE, '.nojekyll'))) ko('.nojekyll presente: Pages servirebbe anche .claude/ e i file esclusi');
+const config = path.join(RADICE, '_config.yml');
+const esclusi = new Set();
+if (fs.existsSync(config)) {
+  let dentro = false;
+  for (const riga of fs.readFileSync(config, 'utf8').split(/\r?\n/)) {
+    if (/^exclude\s*:/.test(riga)) { dentro = true; continue; }
+    if (dentro && /^\s+-\s+/.test(riga)) esclusi.add(riga.replace(/^\s+-\s+/, '').replace(/\s+#.*$/, '').replace(/^["']|["']$/g, '').trim());
+    else if (dentro && /^\S/.test(riga)) dentro = false;
+  }
+}
+for (const f of file.filter((x) => /\.(md|markdown)$/i.test(x))) {
+  const r = rel(f);
+  if (![...esclusi].some((e) => r === e || r.startsWith(e.replace(/\/$/, '') + '/'))) ko(`${r}: sarebbe servito dal sito, va aggiunto a exclude in _config.yml`);
+}
+
 console.log(`${html.length} pagine, ${css.length} fogli di stile controllati`);
 if (errori.length) {
   console.log(`\nVERIFICA KO (${errori.length}):`);

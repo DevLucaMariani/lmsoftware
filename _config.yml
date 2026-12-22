@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll): file del deposito che NON vanno serviti dal sito.
+# Ogni file .md va elencato qui: lo controlla .claude/verifica.cjs.
+exclude:
+  - README.md
+  - CLAUDE.md
+  - .claude
