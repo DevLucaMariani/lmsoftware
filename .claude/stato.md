@@ -40,6 +40,26 @@ deposito pubblico DevLucaMariani/lmsoftware, ramo main.
   e .claude/ 404; pagina iniziale, privacy, rifiuti/, rifiuti/privacy e
   immagini 200.
 
+## 30/12/2026
+
+- Chiesto da Luca (tramite MyControlCenter): il sito dice che SposaTee e
+  Rifiuti Verdellino sono sugli store. Pagine pubbliche aperte il 30/12,
+  Italia, tutte e quattro online e gratuite; autore "LUCA MARIANI" su App
+  Store, "LMSoftware di Mariani Luca" su Google Play:
+  - https://apps.apple.com/it/app/sposatee/id6836374628
+  - https://play.google.com/store/apps/details?id=com.sposatee.app
+  - https://apps.apple.com/it/app/rifiuti-verdellino/id6849222214
+  - https://play.google.com/store/apps/details?id=it.lmsoftware.rifiutiverdellino
+- Tolti "E' in fase di prova" (index) e "In preparazione" (rifiuti/).
+  Pulsanti di testo con gli stili che c'erano: i badge ufficiali vanno
+  scaricati da fuori. "App non ufficiale" resta dov'era.
+- Niente dati strutturati ne' versione inglese; descrizioni e sitemap
+  erano gia' giuste. Visto a 390 e 1280, chiaro e scuro; collegamenti
+  aperti uno per uno.
+- AGENTS.md (per Codex, non tracciato, non creato da questa chat)
+  aggiunto a exclude in _config.yml: la verifica dava KO. Dentro cita
+  `.Codex/verifica.cjs`, che non esiste: la verifica sta in `.claude/`.
+
 ## Da guardare
 
 - `rifiuti/index.html` scarica ancora `dati/calendario-2026.json`, anche
